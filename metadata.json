@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Clone",
+  "description": "A real-time messaging application with chat, status, and profile features using React, Tailwind CSS, Express, and Socket.io.",
+  "requestFramePermissions": []
+}
